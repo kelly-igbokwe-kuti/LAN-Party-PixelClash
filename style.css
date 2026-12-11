@@ -2,3 +2,9 @@ img {
     overflow-clip-margin: content-box;
     overflow: clip;
 }
+
+footer,
+header{
+    background-color: black;
+    width: 100%;
+}

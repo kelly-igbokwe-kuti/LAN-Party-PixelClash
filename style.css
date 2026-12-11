@@ -9,6 +9,11 @@ header{
     width: 100%;
 }
 
+p{
+    color: white;
+}
+
+
 section{
     background-color: gray;
     width: 100%;

@@ -1,14 +1,4 @@
-/* De selector body kiest het element. Een declaratie heeft de vorm eigenschap: waarde; */
-body {
-    max-width: 760px;
-    margin: 24px auto;
-    padding: 0 16px;
-    font-family: system-ui, sans-serif;
-    line-height: 1.55;
-    color: #16262e;
-}
 
-/* Een selector die met een punt begint, kiest een class uit de HTML. */
 .extern {
     color: #14544d;
     background-color: #e3f2ef;

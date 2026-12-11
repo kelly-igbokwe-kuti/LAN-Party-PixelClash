@@ -3,58 +3,70 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Sterrenclub | HTML van nul</title>
+    <title>CSS | Examen WebDesign</title>
+
+    <!-- External CSS laadt regels uit een los bestand. Dit bestand staat naast de HTML. -->
+    <link rel="stylesheet" href="stijl.css">
+
+    <!-- Internal CSS staat in een style-element. Deze regel geldt op deze pagina. -->
+    <style>
+        .intern {
+            color: #793857;
+            border-left: 4px solid currentColor;
+            padding-left: 12px;
+        }
+
+        /* Zelfde selector als in stijl.css. De latere regel wint hier. */
+        .volgorde {
+            color: #793857;
+        }
+    </style>
 </head>
 <body>
-    <header>
-        <p>
-            smth
-        </p>
-    </header>
     <p><a href="../index.html">Alle oefeningen</a></p>
-    <h1>De sterrenclub</h1>
-    <p>Welkom bij onze club. De kijkavond is <b>gratis</b> en begint <i>buiten</i>.</p>
-    <p>Ons favoriete woord is <i>zenit</i>, het punt recht boven je hoofd.</p>
+    <h1>CSS aan je pagina toevoegen</h1>
 
-    <div>
-        <h2>De aarde vanuit de ruimte</h2>
-        <img src="afbeelding.jpg" alt="De aarde gefotografeerd vanuit Apollo 17" width="240">
-        <p>Foto van de Apollo 17-bemanning.</p>
+    <h2>Inline, internal en external</h2>
+    <!-- Inline CSS staat rechtstreeks in het style-attribuut van dit element. -->
+    <p style="color: #224b8c; font-weight: bold;">Inline via style op deze ene alinea.</p>
+    <p class="intern">Internal via een style-blok in de head.</p>
+    <p class="extern">External via de gekoppelde stijl.css.</p>
+    <p class="volgorde">De latere internal regel gebruikt hier paars.</p>
+    <p class="volgorde" style="color: #224b8c;">Een gewone inline regel wint hier en maakt deze tekst blauw.</p>
+
+    <h2>Achtergronden en kleur</h2>
+    <p class="achtergrond-kort">Met <code>background</code> en <code>color</code>.</p>
+    <p class="patroon patroon-een">Met <code>background-color</code>, <code>background-image</code> en <code>no-repeat</code>.</p>
+    <p class="patroon patroon-rij"><code>repeat-x</code> herhaalt horizontaal.</p>
+    <p class="patroon patroon-kolom"><code>repeat-y</code> herhaalt verticaal.</p>
+    <p class="patroon patroon-vlak"><code>repeat</code> herhaalt in beide richtingen.</p>
+
+    <h2>Rand, breedte en hoogte</h2>
+    <div class="kaart rand-kort">Rand met <code>border</code>.</div>
+    <div class="kaart rand-lang">Met <code>border-style</code>, <code>border-width</code> en <code>border-color</code>.</div>
+    <div class="kaart afmetingen">Breedte 240 px, hoogte 110 px.</div>
+
+    <h2>Margin en padding</h2>
+    <!-- De grijze ouder maakt de buitenruimte rond de witte vakken zichtbaar. -->
+    <div class="ruimte-proef">
+        <div class="ruimte-kaart rondom">12 px margin en 16 px padding aan alle kanten.</div>
+        <div class="ruimte-kaart per-kant">Verschillende margin en padding voor boven, rechts, onder en links.</div>
     </div>
 
-    <hr>
-    <h2>Programma</h2>
-    <p>Vrijdagavond<br>Ingang aan de speelplaats</p>
+    <h2>Uitlijning en letters</h2>
+    <p class="tekst-links">Links uitgelijnd, schreefloos met normaal gewicht.</p>
+    <p class="tekst-midden">Gecentreerd, serif met schuine letters.</p>
+    <p class="tekst-rechts">Rechts uitgelijnd, vet en rechtop.</p>
 
-    <table>
-        <caption>De kijkavond</caption>
-        <tr>
-            <th scope="col">Uur</th>
-            <th scope="col">Activiteit</th>
-        </tr>
-        <tr>
-            <td>19.30</td>
-            <td>Telescoop opstellen</td>
-        </tr>
-        <tr>
-            <td>20.00</td>
-            <td>De maan bekijken</td>
-        </tr>
-    </table>
-
-    <h2>Meebrengen</h2>
-    <ul>
-        <li>Warme jas</li>
-        <li>Zaklamp</li>
-    </ul>
-
-    <h2>Zo doe je mee</h2>
-    <ol>
-        <li>Meld je bij de ingang.</li>
-        <li>Wacht tot de kijker is opgesteld.</li>
-        <li>Kijk door het oculair.</li>
-    </ol>
-
-    <p>Een vraag? <a href="contact.html">Ga naar de contactpagina</a>.</p>
+    <h2>Tekst rond een float</h2>
+    <div class="float-proef">
+        <img class="float-links" src="../01-html/afbeelding.jpg" alt="De aarde" width="88">
+        <p>Deze afbeelding zweeft links. De tekst gebruikt eerst de ruimte rechts van de afbeelding. Zodra de tekst verder gaat dan de onderkant van de afbeelding, kan ze weer de volledige breedte gebruiken.</p>
+    </div>
+    <div class="float-proef">
+        <img class="float-rechts" src="../01-html/afbeelding.jpg" alt="De aarde" width="88">
+        <p>Deze afbeelding zweeft rechts. De tekst begint links van de afbeelding. Controleer het verschil door in de stylesheet <code>float: right</code> te veranderen in <code>float: left</code>.</p>
+    </div>
+    <p><a href="https://www.w3schools.com/css/">CSS op W3Schools</a></p>
 </body>
 </html>
